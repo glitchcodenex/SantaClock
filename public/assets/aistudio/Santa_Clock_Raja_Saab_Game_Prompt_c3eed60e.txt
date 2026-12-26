@@ -1,0 +1,228 @@
+SANTA CLOCK – RAJA SAAB EDITION
+Complete Game Development Prompt
+
+Act as an expert game developer, UI/UX designer, and JavaScript engineer.
+
+Build a complete, playable, mobile-friendly 2D Christmas driving adventure game called “SANTA CLOCK – RAJA SAAB EDITION”.
+
+The game should have a beautiful royal Christmas atmosphere, a cartoon-inspired Prabhas character, snowy environments, exciting driving gameplay, and gift-delivery missions.
+
+1. GAME INTRODUCTION AND STORY
+
+- Start inside a normal, beautiful house decorated for Christmas.
+- Show a young boy talking with his father.
+- The boy asks his father for a Christmas gift from Santa.
+- Each level should have a different gift request.
+- After the conversation finishes, clouds gradually cover the screen.
+- The clouds move away to reveal Santa Clock, ready to deliver the requested gift.
+- Keep the introduction simple and cinematic.
+
+2. MAIN CHARACTER – SANTA CLOCK
+
+Create a cartoon-inspired character resembling Prabhas, with a Raja Saab-inspired royal Christmas appearance.
+
+Character design:
+- Stylish Santa Claus beard.
+- Royal Christmas costume.
+- Attractive facial expression.
+- Ice and snow-inspired costume details.
+- Royal fantasy appearance.
+- A beautiful Christmas-themed vehicle.
+
+Keep the character visually consistent throughout the game. Use original artwork rather than copying movie stills or promotional assets.
+
+3. CHRISTMAS ENVIRONMENT
+
+The entire game must have a beautiful winter Christmas atmosphere.
+
+Include:
+- Continuous snowfall from the top of the screen.
+- Snow accumulated on houses and rooftops.
+- Snow-covered roads and mountains.
+- Ice formations and frozen surfaces.
+- Green pine trees covered with snow.
+- Beautiful decorated Christmas trees.
+- Glowing Christmas lights.
+- Decorative lights around houses.
+- Frozen waterfalls and icy surroundings.
+- Winter sky and clouds.
+
+Use attractive lighting and smooth environmental animations. Snowfall must continue during gameplay without interfering with controls.
+
+4. SANTA CLOCK DRIVING SYSTEM
+
+Create a playable driving system with responsive touchscreen controls.
+
+Mobile controls:
+1. Forward – Move the vehicle forward.
+2. Reverse – Move the vehicle backward.
+3. Left – Turn left.
+4. Right – Turn right.
+5. Brake – Stop the vehicle.
+6. Horn – Play a horn sound.
+7. Boost – Temporarily increase speed.
+
+Requirements:
+- Smooth vehicle movement.
+- Responsive steering.
+- Proper acceleration and braking.
+- Vehicle animation.
+- Road-following gameplay.
+- Collision detection.
+- Mobile touchscreen support.
+- Desktop keyboard support.
+
+5. MAP AND LEVEL SYSTEM
+
+Display a beautiful map before starting each level.
+
+Each level must have:
+- A different environment.
+- A different route.
+- A new gift destination.
+- A clear starting point and destination.
+- Visible stage progression.
+
+Maps must change according to the current level.
+
+6. LEVEL 1 – SNOW MOUNTAIN ADVENTURE
+
+Santa Clock must deliver the first requested Christmas gift.
+
+Create three stages:
+
+STAGE 1 – SNOW MOUNTAINS
+- Snow-covered mountain roads.
+- Beautiful snowy pine trees.
+- Ice formations.
+- Falling snow.
+
+STAGE 2 – WATERFALL
+- Beautiful frozen waterfall environment.
+- Icy roads.
+- Snow-covered surroundings.
+
+STAGE 3 – MOUNTAIN BRIDGE
+- A wooden mountain bridge.
+- Snow-covered bridge surface.
+- Beautiful mountain scenery.
+
+FINAL DESTINATION:
+- Santa Clock reaches the boy's house.
+- Santa delivers the requested gift.
+- The boy becomes happy.
+- Show a beautiful gift-delivery animation.
+- Display “LEVEL COMPLETED”.
+
+7. LEVEL 2 – NEW ADVENTURE
+
+- Introduce a completely different map.
+- Change the environmental design.
+- Add new roads and obstacles.
+- Introduce another gift request.
+- Make the gameplay slightly more challenging.
+
+8. LEVEL 3 – FOREST ADVENTURE
+
+- Beautiful green forest.
+- Snow-covered trees.
+- Christmas decorations.
+- Forest roads.
+- Small bridges.
+- New obstacles.
+- Another gift-delivery mission.
+
+9. GAME UI DESIGN
+
+Create a premium, attractive Christmas-themed interface.
+
+Main menu:
+- Game logo.
+- Start Game.
+- Select Level.
+- Settings.
+- Sound On/Off.
+
+Gameplay screen:
+- Current level indicator.
+- Stage progress.
+- Driving controls.
+- Pause button.
+- Restart button.
+- Map indicator.
+
+Completion screen:
+- Gift delivery animation.
+- Happy boy.
+- Level completion message.
+- Next Level button.
+
+10. SOUND AND ANIMATIONS
+
+Include:
+- Christmas background music.
+- Soft snowfall sounds.
+- Vehicle engine sound.
+- Horn sound.
+- Button interaction sounds.
+- Gift delivery sound.
+- Level completion sound.
+
+Use smooth animations for:
+- Falling snow.
+- Moving clouds.
+- Santa driving.
+- Christmas lights.
+- Gift delivery.
+
+11. TECHNICAL REQUIREMENTS
+
+Technology:
+- HTML5
+- CSS3
+- JavaScript
+- HTML5 Canvas
+
+Requirements:
+- Responsive mobile-first design.
+- Smooth 2D gameplay.
+- Touchscreen controls.
+- Keyboard controls.
+- LocalStorage for saving unlocked levels.
+- No login.
+- No paid APIs.
+- No external backend required.
+- Organized and reusable code.
+- Proper game-state management.
+- Working collision detection.
+- Optimized animations.
+
+Use original or properly licensed graphics and audio assets.
+
+12. IMPORTANT DEVELOPMENT INSTRUCTIONS
+
+Do not create just a landing page or static game mockup.
+
+Build an actual playable game.
+
+- Every button must work.
+- Every implemented level must have a playable route.
+- The vehicle must respond to player input.
+- The map must update between levels.
+- Gift delivery must trigger after reaching the destination.
+- Prioritize functional gameplay before decorative effects.
+
+DEVELOPMENT PRIORITY
+
+First, build and test Level 1 completely:
+Snow Mountains → Waterfall → Mountain Bridge → Boy's House → Gift Delivery.
+
+Make sure all driving controls, collisions, map progression, animations, and the completion screen work.
+
+After Level 1 is fully playable, add Level 2 and Level 3 using the same game architecture.
+
+FINAL GOAL
+
+Create an enjoyable Christmas driving adventure where a royal cartoon-inspired Prabhas Santa Clock drives through beautiful snowy mountains, frozen waterfalls, mountain bridges, and Christmas forests to deliver gifts to children.
+
+The final game should feel like a beautiful Christmas fantasy adventure with a royal Raja Saab-inspired visual identity.

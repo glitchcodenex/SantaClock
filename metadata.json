@@ -1,0 +1,6 @@
+{
+  "name": "Santa Clock – Raja Saab Edition",
+  "description": "A royal 2D Christmas driving adventure through snowy mountains, frozen waterfalls, wooden bridges, and pinewood forests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
